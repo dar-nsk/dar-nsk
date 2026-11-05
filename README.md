@@ -22,17 +22,17 @@
 <tr>
 <td width="50%">
 
-- 🎓 **Education:** Pursuing B.Tech in Computer Engineering at **KKWIEER, Nashik**[cite: 1]
+- 🎓 **Education:** Pursuing B.Tech in Computer Engineering at **KKWIEER, Nashik**
 - 🌱 **Interests:** Scalable web architecture, data analytics, and algorithmic problem-solving
 - ⚡ **Fun Fact:** I love turning complex spatial data and real-world challenges into clean code!
 
 </td>
 <td width="50%">
 
-- 🏆 **Amazon Future Engineer Scholar** (2024)[cite: 1]
-- 💡 **Mentee** at Codess Cafe[cite: 1]
-- 🚀 **Google Arcade Facilitator** (2024, Cohort 2) – Advanced Milestone[cite: 1]
-- 🏅 **Truth Tell Hackathon** (2025) – Prototype Phase[cite: 1]
+- 🏆 **Amazon Future Engineer Scholar** (2024)
+- 💡 **Mentee** at Codess Cafe
+- 🚀 **Google Arcade Facilitator** (2024, Cohort 2) – Advanced Milestone
+- 🏅 **Truth Tell Hackathon** (2025) – Prototype Phase
 
 </td>
 </tr>
@@ -62,26 +62,26 @@
 <tr>
 <td width="33%" valign="top">
 
-#### 🌿 **Skinderma**[cite: 1]
-*Smart companion for healthier, more confident skin[cite: 1].*
-- **Tech:** HTML · CSS · Node.js · MySQL · TensorFlow[cite: 1]
-- 🔗 [GitHub Repository](https://github.com/dar-nsk/Skinderma)[cite: 1]
+#### 🌿 **Skinderma**
+*Smart companion for healthier, more confident skin.*
+- **Tech:** HTML · CSS · Node.js · MySQL · TensorFlow
+- 🔗 [GitHub Repository](https://github.com/dar-nsk/Skinderma)
 
 </td>
 <td width="33%" valign="top">
 
-#### 🧠 **CalmConnect**[cite: 1]
-*Safe space for mental wellness, self-assessments, and counselor connection[cite: 1].*
-- **Tech:** React · Next.js · MongoDB · Express.js[cite: 1]
-- 🔗 [GitHub Repository](https://github.com/dar-nsk/CalmConnect)[cite: 1]
+#### 🧠 **CalmConnect**
+*Safe space for mental wellness, self-assessments, and counselor connection.*
+- **Tech:** React · Next.js · MongoDB · Express.js
+- 🔗 [GitHub Repository](https://github.com/dar-nsk/CalmConnect)
 
 </td>
 <td width="33%" valign="top">
 
-#### 🌐 **Togetherly**[cite: 1]
-*Secure, real-time community platform based on interests and locations[cite: 1].*
-- **Tech:** React · Spring Boot · PostgreSQL[cite: 1]
-- 🔗 [GitHub Repository](https://github.com/dar-nsk/Togetherly)[cite: 1]
+#### 🌐 **Togetherly**
+*Secure, real-time community platform based on interests and locations.*
+- **Tech:** React · Spring Boot · PostgreSQL
+- 🔗 [GitHub Repository](https://github.com/dar-nsk/Togetherly)
 
 </td>
 </tr>
@@ -100,5 +100,5 @@
 ---
 
 <div align="center">
-  <i>✨ “Strive not to be a success, but rather to be of value.” – Albert Einstein</i>[cite: 1]
+  <i>✨ “Strive not to be a success, but rather to be of value.” – Albert Einstein</i>
 </div>
