@@ -89,13 +89,17 @@
 
 ---
 
+
 ### 📊 **GitHub Analytics**
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dar-nsk&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="dar-nsk's GitHub stats" />
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dar-nsk&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=dar-nsk&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dar-nsk&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" />
+
 </div>
+
 
 ---
 
