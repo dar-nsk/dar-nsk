@@ -94,14 +94,14 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=dar-nsk&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
+<img src="./profile/stats.svg" width="48%" alt="GitHub Stats" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dar-nsk&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" />
+<img src="./profile/top-langs.svg" width="48%" alt="Top Languages" />
 
 </div>
 
-
 ---
+
 
 <div align="center">
   <i>✨ “Strive not to be a success, but rather to be of value.” – Albert Einstein</i>
