@@ -18,6 +18,8 @@
 
 ### 💻 **About Me**
 
+![Profile views](https://komarev.com)
+
 <table align="center">
 <tr>
 <td width="50%">
