@@ -57,39 +57,38 @@
 
 ---
 
-### 🚀 **Featured Projects**
+## 🚀 Featured Projects
 
-<table align="center">
-<tr>
-<td width="33%" valign="top">
-
-#### 🌿 **Skinderma**
-*Smart companion for healthier, more confident skin.*
-- **Tech:** HTML · CSS · Node.js · MySQL · TensorFlow
-- 🔗 [GitHub Repository](https://github.com/dar-nsk/Skinderma)
-
-</td>
-<td width="33%" valign="top">
-
-#### 🧠 **CalmConnect**
-*Safe space for mental wellness, self-assessments, and counselor connection.*
-- **Tech:** React · Next.js · MongoDB · Express.js
-- 🔗 [GitHub Repository](https://github.com/dar-nsk/CalmConnect)
-
-</td>
-<td width="33%" valign="top">
-
-#### 🌐 **Togetherly**
-*Secure, real-time community platform based on interests and locations.*
-- **Tech:** React · Spring Boot · PostgreSQL
-- 🔗 [GitHub Repository](https://github.com/dar-nsk/Togetherly)
-
-</td>
-</tr>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🌿 Skinderma</h3>
+      <p>Smart companion for healthier, more confident skin.</p>
+      <br/>
+      <a href="https://github.com/dar-nsk/Skinderma">
+        <img src="https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&logo=github" alt="Skinderma Repository"/>
+      </a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧠 CalmConnect</h3>
+      <p>Safe space for mental wellness, self-assessments, and counselor connection.</p>
+      <br/>
+      <a href="https://github.com/YOUR_USERNAME/CalmConnect">
+        <img src="https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&logo=github" alt="CalmConnect Repository"/>
+      </a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌐 Togetherly</h3>
+      <p>Secure, real-time community platform based on interests and locations.</p>
+      <br/>
+      <a href="https://github.com/YOUR_USERNAME/Togetherly">
+        <img src="https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&logo=github" alt="Togetherly Repository"/>
+      </a>
+    </td>
+  </tr>
 </table>
 
 ---
-
 
 ### 📊 **GitHub Analytics**
 
